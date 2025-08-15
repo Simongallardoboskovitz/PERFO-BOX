@@ -1,0 +1,7 @@
+{
+  "name": "CAJA",
+  "description": "A real-time body detection and tagging application that uses your webcam to identify people and allows you to apply custom tags to them with a futuristic hologram effect.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
